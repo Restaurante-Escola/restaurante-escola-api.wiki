@@ -1,3 +1,5 @@
+(logo restaurante escola)
+
 # Projeto Restaurante Escola
 
 Aplicação feita para o Projeto Restaurante Escola por meio de uma atividade interdisciplinar realizada nos 7º e 8º semestres na Universidade Católica de Santos.
@@ -11,3 +13,5 @@ O Projeto Restaurante-escola “Estação Bistrô” é desenvolvido pela Socied
 - Angular
 - Git
 
+### Diagrama de Componentes
+(imagem)
