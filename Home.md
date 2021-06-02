@@ -15,3 +15,5 @@ O Projeto Restaurante-escola “Estação Bistrô” é desenvolvido pela Socied
 
 ### Diagrama de Componentes
 (imagem)
+
+### Diagrama de Classes
