@@ -1,0 +1,1 @@
+Toda a documentação sobre este projeto desde diagramas de caso de uso, diagrama de classes e etc pode ser encontrada [aqui](https://drive.google.com/file/d/1gdNjHHytcmwLIg-VWl1VUeocPK8qxyVj/view?usp=sharing).
