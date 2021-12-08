@@ -1,0 +1,1 @@
+Segue um anexo com o PDF da pesquisa de um sistema para a realização da frequência da turma de forma automática, utilizando processamento de imagem.
