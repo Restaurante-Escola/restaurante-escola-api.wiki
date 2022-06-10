@@ -14,4 +14,4 @@ A documentação do projeto contem:
 - Documentação do Projeto Restaurante Escola [Aqui](https://drive.google.com/file/d/1wHgGXrGZNkxwzcd3j45_n9YUWdpjN26C/view?usp=sharing)
 
 
-Todos os itens acima podem ser encontrados [aqui](https://drive.google.com/file/d/1gdNjHHytcmwLIg-VWl1VUeocPK8qxyVj/view?usp=sharing).
+Todos os itens acima podem ser encontrados [aqui](https://drive.google.com/drive/folders/1VQGkuWTcjrgiAxP-gzxROrNeXpq04oVI?usp=sharing)
