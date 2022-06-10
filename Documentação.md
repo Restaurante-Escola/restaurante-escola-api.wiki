@@ -1,9 +1,8 @@
 A documentação do projeto contem:
 - BPMN
 ![BPMN-RestauranteEscola2022](https://user-images.githubusercontent.com/84877842/173140161-7eda4257-bed8-4290-b679-25e663545ed8.png)
-- Diagrama de Classes
 - Diagrama de Componentes
-![BPMN-RestauranteEscola2022](https://user-images.githubusercontent.com/84877842/173140037-da4efcc9-a0d6-4f27-8fd6-fcbb5519ec2f.png)
+![Diagrama de Componentes](https://user-images.githubusercontent.com/84877842/173142864-c1a59503-e98d-4f16-873d-e5e786f6d3c3.jpeg)
 - Diagrama de Implantação
 ![DiagramaImplatacao](https://user-images.githubusercontent.com/84877842/173140240-34bafe80-2ee0-4625-985e-e9c8e0f17751.png)
 - Diagrama de Caso de Uso
