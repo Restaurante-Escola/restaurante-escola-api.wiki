@@ -11,5 +11,7 @@ A documentação do projeto contem:
 - Regras de Negócio
 - Fluxos de Uso
 - Requisitos Funcionais e não funcionais
+- Documentação do Projeto Restaurante Escola
+
 
 Todos os itens acima podem ser encontrados [aqui](https://drive.google.com/file/d/1gdNjHHytcmwLIg-VWl1VUeocPK8qxyVj/view?usp=sharing).
