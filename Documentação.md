@@ -7,9 +7,8 @@ A documentação do projeto contem:
 ![DiagramaImplatacao](https://user-images.githubusercontent.com/84877842/173140240-34bafe80-2ee0-4625-985e-e9c8e0f17751.png)
 - Diagrama de Caso de Uso
 ![useCaseDiagram](https://user-images.githubusercontent.com/84877842/173140279-3cf93715-daea-4a5f-b1e5-37f9380d787c.png)
-- Regras de Negócio
-- Fluxos de Uso
-- Requisitos Funcionais e não funcionais
+- Termo de abertura do Projeto [aqui](https://drive.google.com/file/d/1xELOH8ETQ1e9-3t0fwL-3Z1_PQcX1unt/view?usp=sharing)
+- Requisitos Funcionais e não funcionais [aqui](https://drive.google.com/file/d/1C-5dNiAypFJkkVa-IYibuPn0fTC3tlRo/view?usp=sharing)
 - Documentação do Projeto Restaurante Escola [Aqui](https://drive.google.com/file/d/1wHgGXrGZNkxwzcd3j45_n9YUWdpjN26C/view?usp=sharing)
 
 
